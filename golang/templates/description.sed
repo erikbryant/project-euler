@@ -27,10 +27,13 @@ s:[\\]approx:≅:g
 s:[\\]cdots:...:g
 s:[\\]cdot:x:g
 s:[\\]displaystyle::g
+s:[\\]dots:...:g
+s:[\\]equiv:≣:g
 s:[\\]ge:>=:g
 s:[\\]gt:>:g
 s:[\\]lt:<:g
 s:[\\]le:<=:g
+s:[\\]mod:mod:g
 s:[\\]operatorname::g
 s:[\\]phi:ɸ:g
 s:[\\]quad:  :g
