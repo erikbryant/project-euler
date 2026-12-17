@@ -1,0 +1,4 @@
+github.com/erikbryant/util-golang v0.43.0 h1:6dzWt6k8Gmc08oJOlycPjgl7Fhh1gC/u8FRdUogRt58=
+github.com/erikbryant/util-golang v0.43.0/go.mod h1:+59qqsGdnfQOSk03fBL8tbnwWAOmPU8m19lLTNWu0rI=
+golang.org/x/text v0.44.0 h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=
+golang.org/x/text v0.44.0/go.mod h1:S4FR1waQ9LbjQTls97SyRjDaUUVkaM+cXwwuG/G+MwY=
