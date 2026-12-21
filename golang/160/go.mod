@@ -3,6 +3,6 @@ module 160
 go 1.27.4
 
 require (
-	github.com/erikbryant/util-golang v0.42.0
-	golang.org/x/text v0.44.0
+	github.com/erikbryant/util-golang v0.43.0
+	golang.org/x/text v0.45.0
 )
